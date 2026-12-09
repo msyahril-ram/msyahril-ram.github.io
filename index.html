@@ -1,0 +1,418 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio of M. Syahril Ramadhani, S.Tr.Kom.">
+    <title>M. Syahril Ramadhani, S.Tr.Kom. | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #0b0b0d;
+            color: #f5f5f5;
+            font-family: Arial, sans-serif;
+            line-height: 1.7;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            background: rgba(11,11,13,.92);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid #252529;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 19px;
+            font-weight: bold;
+            letter-spacing: 3px;
+        }
+
+        nav {
+            display: flex;
+            gap: 28px;
+        }
+
+        nav a {
+            color: #aaa;
+            text-decoration: none;
+            font-size: 13px;
+            transition: .3s;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        .hero {
+            min-height: 88vh;
+            padding: 80px 12%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 70px;
+        }
+
+        .hero-content {
+            flex: 1;
+        }
+
+        .eyebrow {
+            color: #999;
+            font-size: 12px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            font-size: clamp(38px, 5.5vw, 70px);
+            line-height: 1.12;
+            margin: 24px 0;
+            letter-spacing: -2px;
+        }
+
+        h1 span {
+            color: #85858d;
+        }
+
+        .hero p {
+            color: #aaa;
+            max-width: 540px;
+            font-size: 16px;
+        }
+
+        .button {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 24px;
+            border: 1px solid #777;
+            color: white;
+            text-decoration: none;
+            font-size: 13px;
+            transition: .3s;
+        }
+
+        .button:hover {
+            background: white;
+            color: black;
+        }
+
+        .hero-image {
+            flex: 0 0 330px;
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: 430px;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+            border-radius: 10px;
+            border: 1px solid #343438;
+        }
+
+        section {
+            padding: 85px 12%;
+            border-top: 1px solid #252529;
+        }
+
+        .section-label {
+            color: #777;
+            text-transform: uppercase;
+            font-size: 11px;
+            letter-spacing: 3px;
+        }
+
+        h2 {
+            font-size: 32px;
+            margin: 12px 0 25px;
+        }
+
+        .description {
+            color: #aaa;
+            max-width: 760px;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+            margin-top: 35px;
+        }
+
+        .card {
+            padding: 30px;
+            background: #141417;
+            border: 1px solid #29292e;
+            border-radius: 8px;
+            transition: .3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #666;
+        }
+
+        .card h3 {
+            font-size: 22px;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #999;
+            font-size: 14px;
+        }
+
+        .status {
+            display: inline-block;
+            margin-top: 22px;
+            color: #aaa;
+            font-size: 12px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 25px;
+        }
+
+        .skill {
+            border: 1px solid #333;
+            padding: 10px 17px;
+            border-radius: 4px;
+            color: #bbb;
+            font-size: 13px;
+        }
+
+        .contact-link {
+            color: white;
+            text-decoration: none;
+        }
+
+        .contact-link:hover {
+            color: #aaa;
+        }
+
+        footer {
+            padding: 30px 8%;
+            text-align: center;
+            color: #666;
+            font-size: 12px;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                padding: 18px 6%;
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                gap: 17px;
+            }
+
+            nav a {
+                font-size: 12px;
+            }
+
+            .hero {
+                min-height: auto;
+                padding: 65px 8%;
+                flex-direction: column-reverse;
+                text-align: center;
+                gap: 35px;
+            }
+
+            .hero-image {
+                flex: none;
+                width: min(260px, 75%);
+            }
+
+            .hero-image img {
+                height: 330px;
+            }
+
+            .hero p {
+                margin: auto;
+            }
+
+            section {
+                padding: 65px 8%;
+            }
+
+            .projects {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">SYAHRIL</div>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<main>
+
+    <div class="hero">
+        <div class="hero-content">
+            <div class="eyebrow">Personal Portfolio</div>
+
+            <h1>
+                M. Syahril<br>
+                <span>Ramadhani, S.Tr.Kom</span>
+            </h1>
+
+            <p>
+                I build a life I'm proud of, focusing on
+                technology, music, and creative projects.
+            </p>
+
+            <a href="#about" class="button">
+                Explore My Journey →
+            </a>
+        </div>
+
+        <div class="hero-image">
+            <img src="images/profile.jpg"
+                 alt="M. Syahril Ramadhani, S.Tr.Kom">
+        </div>
+    </div>
+
+    <section id="about">
+        <div class="section-label">Introduction</div>
+        <h2>About Me</h2>
+
+        <p class="description">
+            I'm M. Syahril Ramadhani, S.Tr.Kom., currently
+            working as a Customer Service Representative
+            at Bank Mandiri.
+
+            <br><br>
+
+            Beyond my professional career in banking,
+            I'm interested in technology, research,
+            data analysis, and artificial intelligence.
+
+            <br><br>
+
+            I'm continuously developing my technical
+            knowledge and exploring new ideas through
+            personal projects and independent learning.
+        </p>
+    </section>
+
+    <section id="projects">
+        <div class="section-label">What I'm Building</div>
+        <h2>Selected Projects</h2>
+
+        <p class="description">
+            Personal initiatives focused on technology,
+            artificial intelligence, and research.
+        </p>
+
+        <div class="projects">
+
+            <div class="card">
+                <h3>JARVIS</h3>
+                <p>
+                    A personal AI assistant concept designed
+                    to explore intelligent interaction,
+                    automation, and productivity.
+                </p>
+                <span class="status">● In Development</span>
+            </div>
+
+            <div class="card">
+                <h3>ARES</h3>
+                <p>
+                    An AI-powered intelligence project
+                    focused on research, information
+                    analysis, and knowledge exploration.
+                </p>
+                <span class="status">● In Development</span>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="section-label">Capabilities</div>
+        <h2>Skills & Interests</h2>
+
+        <div class="skills">
+            <span class="skill">Banking & Finance</span>
+            <span class="skill">Programming</span>
+            <span class="skill">Data Analysis</span>
+            <span class="skill">Research & Intelligence</span>
+            <span class="skill">AI Engineering</span>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="section-label">Get in Touch</div>
+        <h2>Let's Connect.</h2>
+
+        <p class="description">
+            Open to meaningful conversations,
+            professional connections, and collaboration.
+        </p>
+
+        <p style="margin-top:25px;">
+            Email    :
+            <a class="contact-link"
+               href="mailto:muhammadsyahrilramadani081@gmail.com">
+                muhammadsyahrilramadani081@gmail.com
+            </a>
+        </p>
+
+        <p>
+            Instagram:
+            <a class="contact-link"
+               href="https://instagram.com/msyahrilr_"
+               target="_blank">
+                @msyahrilr_
+            </a>
+        </p>
+
+        <p>
+             WhatsApp:
+            <a class="contact-link"
+                href="https://wa.me/62816281120" target="_blank">
+                 Chat with me
+            </a>
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    © 2026 M. Syahril Ramadhani, S.Tr.Kom. All Rights Reserved.
+</footer>
+
+</body>
+</html>
