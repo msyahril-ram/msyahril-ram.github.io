@@ -1065,7 +1065,12 @@ footer {
         gap: 10px 16px;
         padding: 12px 18px;
     }
-    .logo { grid-column: 2; grid-row: 1; }
+    .logo {
+        grid-column: 1 / -1;
+        grid-row: 1;
+        justify-self: center;
+        margin-inline: auto;
+    }
     .nav-links {
         grid-column: 1 / -1;
         grid-row: 2;
@@ -1683,17 +1688,24 @@ function toggleSound(button) {
     videos.forEach(video => playbackObserver.observe(video));
 })();
 
-// Keep the gold navigation marker in sync with the section in view.
+// Keep the gold navigation marker aligned with the section nearest the sticky header.
 (function () {
     const nav = document.querySelector(".nav-links");
+    const header = document.querySelector("header");
     const links = Array.from(document.querySelectorAll('.nav-links a[href^="#"]'));
     const sections = links
         .map(link => document.querySelector(link.getAttribute("href")))
         .filter(Boolean);
 
-    if (!nav || !links.length || !sections.length) return;
+    if (!nav || !header || !links.length || !sections.length) return;
+
+    let activeSectionId = null;
+    let ticking = false;
 
     const setActiveLink = (sectionId) => {
+        if (!sectionId || sectionId === activeSectionId) return;
+        activeSectionId = sectionId;
+
         let activeLink = null;
         links.forEach(link => {
             const isActive = link.getAttribute("href") === "#" + sectionId;
@@ -1706,7 +1718,7 @@ function toggleSound(button) {
             }
         });
 
-        // On narrow screens, keep the active item visible in the horizontal menu.
+        // Keep the active item visible in the horizontal mobile menu.
         if (activeLink && window.matchMedia("(max-width: 768px)").matches) {
             const navRect = nav.getBoundingClientRect();
             const linkRect = activeLink.getBoundingClientRect();
@@ -1716,19 +1728,44 @@ function toggleSound(button) {
         }
     };
 
-    if (!("IntersectionObserver" in window)) return;
+    const updateActiveSection = () => {
+        ticking = false;
+        const activationLine = header.getBoundingClientRect().height + 24;
+        let current = sections[0];
 
-    const sectionObserver = new IntersectionObserver((entries) => {
-        const visible = entries
-            .filter(entry => entry.isIntersecting)
-            .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
-        if (visible.length) setActiveLink(visible[0].target.id);
-    }, {
-        rootMargin: "-20% 0px -60% 0px",
-        threshold: [0, 0.15, 0.3, 0.5, 0.75]
+        for (const section of sections) {
+            if (section.getBoundingClientRect().top <= activationLine) {
+                current = section;
+            } else {
+                break;
+            }
+        }
+
+        // Ensure the final section becomes active at the bottom of the page.
+        if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
+            current = sections[sections.length - 1];
+        }
+
+        setActiveLink(current.id);
+    };
+
+    const requestUpdate = () => {
+        if (ticking) return;
+        ticking = true;
+        window.requestAnimationFrame(updateActiveSection);
+    };
+
+    links.forEach(link => {
+        link.addEventListener("click", () => {
+            const target = document.querySelector(link.getAttribute("href"));
+            if (target) setActiveLink(target.id);
+        });
     });
 
-    sections.forEach(section => sectionObserver.observe(section));
+    window.addEventListener("scroll", requestUpdate, { passive: true });
+    window.addEventListener("resize", requestUpdate);
+    window.addEventListener("load", requestUpdate);
+    requestUpdate();
 })();
 
 // Scroll reveal: gracefully falls back to visible content if unsupported.
