@@ -603,6 +603,16 @@ a, button, .project-card, .video-card, .skill, .hero-image img, .logo img {
     height: 1px;
     background: linear-gradient(90deg, transparent, rgba(201,168,90,.65), transparent);
 }
+.project-art {
+    width: 100%;
+    margin: 0 0 22px;
+    overflow: hidden;
+    border: 1px solid rgba(201,168,90,.28);
+    border-radius: 10px;
+    background: #0b0c0d;
+    aspect-ratio: 16 / 8;
+}
+.project-art img { display:block; width:100%; height:100%; object-fit:cover; }
 .project-card-top {
     display: flex;
     align-items: center;
@@ -1223,6 +1233,7 @@ footer {
                 <span class="project-index">01 / PERSONAL AI</span>
                 <span class="project-status">IN DEVELOPMENT</span>
             </div>
+            <figure class="project-art"><img src="images/projects/jarvis.svg" alt="Personal AI assistant interface concept with voice interaction" loading="lazy" decoding="async"></figure>
             <h3>JARVIS</h3>
             <p class="project-lead">A personal AI assistant built to make everyday computer interaction more natural and useful.</p>
             <div class="project-details">
@@ -1247,6 +1258,7 @@ footer {
                 <span class="project-index">02 / DISPLAY TECHNOLOGY</span>
                 <span class="project-status">IN DEVELOPMENT</span>
             </div>
+            <figure class="project-art"><img src="images/projects/ares.svg" alt="Windows screen mirrored to an Android tablet concept" loading="lazy" decoding="async"></figure>
             <h3>ARES</h3>
             <p class="project-lead">A Windows-to-Android display system designed to mirror a PC screen to a tablet, with an extended virtual-display path planned.</p>
             <div class="project-details">
@@ -1272,6 +1284,7 @@ footer {
                 <span class="project-index">03 / DATA INTELLIGENCE</span>
                 <span class="project-status">IN DEVELOPMENT</span>
             </div>
+            <figure class="project-art"><img src="images/projects/oracle.svg" alt="Data intelligence dashboard concept with analytics and structured records" loading="lazy" decoding="async"></figure>
             <h3>ORACLE</h3>
             <p class="project-lead">A modular data collection and validation system designed to turn authorized sources into structured, auditable datasets.</p>
             <div class="project-details">
@@ -1296,6 +1309,7 @@ footer {
                 <span class="project-index">04 / ENGINEERING WORKSPACE</span>
                 <span class="project-status">IN DEVELOPMENT</span>
             </div>
+            <figure class="project-art"><img src="images/projects/nexus.svg" alt="Integrated engineering workspace and workflow dashboard concept" loading="lazy" decoding="async"></figure>
             <h3>PROJECT NEXUS</h3>
             <p class="project-lead">A central engineering workspace coordinating standards, repositories, and development workflows across personal software projects.</p>
             <div class="project-details">
