@@ -5,7 +5,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="description" content="M. Syahril Ramadhani - Personal Portfolio">
+<meta name="description" content="M. Syahril Ramadhani, S.Tr.Kom. — banking professional building projects in AI, software, data intelligence, and creative technology.">
+<meta name="theme-color" content="#090909">
+<meta property="og:type" content="website">
+<meta property="og:title" content="M. Syahril Ramadhani, S.Tr.Kom. | Portfolio">
+<meta property="og:description" content="Banking, technology, research, and independent software projects.">
+<meta property="og:url" content="https://msyahril-ram.github.io/">
+<meta property="og:image" content="https://msyahril-ram.github.io/images/profile.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="M. Syahril Ramadhani | Portfolio">
+<meta name="twitter:description" content="Banking, technology, research, and independent software projects.">
+<meta name="twitter:image" content="https://msyahril-ram.github.io/images/profile.jpg">
+<link rel="canonical" href="https://msyahril-ram.github.io/">
 <link rel="icon" type="image/png" href="images/logo.png">
 <title>M. Syahril Ramadhani, S.Tr.Kom. | Portfolio</title>
 
@@ -30,6 +41,27 @@ body {
 a {
     color: inherit;
     text-decoration: none;
+}
+
+a:focus-visible, button:focus-visible {
+    outline: 2px solid #c9ad70;
+    outline-offset: 4px;
+}
+
+.skip-link {
+    position: fixed;
+    z-index: 1000;
+    top: 12px;
+    left: 12px;
+    padding: 10px 14px;
+    color: #090909;
+    background: #c9ad70;
+    transform: translateY(-160%);
+    transition: transform 180ms ease;
+}
+
+.skip-link:focus {
+    transform: translateY(0);
 }
 
 header {
@@ -142,9 +174,14 @@ a, button, .project-card, .video-card, .skill, .hero-image img, .logo img {
     transition: transform 240ms ease;
 }
 
-.nav-links a:hover::after {
+.nav-links a:hover::after,
+.nav-links a.is-active::after {
     transform: scaleX(1);
     transform-origin: left;
+}
+
+.nav-links a.is-active {
+    color: #f5f5f5;
 }
 
 .logo img {
@@ -566,6 +603,16 @@ a, button, .project-card, .video-card, .skill, .hero-image img, .logo img {
     height: 1px;
     background: linear-gradient(90deg, transparent, rgba(201,168,90,.65), transparent);
 }
+.project-art {
+    width: 100%;
+    margin: 0 0 22px;
+    overflow: hidden;
+    border: 1px solid rgba(201,168,90,.28);
+    border-radius: 10px;
+    background: #0b0c0d;
+    aspect-ratio: 16 / 8;
+}
+.project-art img { display:block; width:100%; height:100%; object-fit:cover; }
 .project-card-top {
     display: flex;
     align-items: center;
@@ -862,16 +909,6 @@ footer {
     font-size: 11px;
 }
 
-.visitor-counter {
-    margin-bottom: 20px;
-}
-
-.visitor-counter p {
-    font-size: 10px;
-    letter-spacing: 2px;
-    margin-bottom: 5px;
-}
-
 /* RESPONSIVE */
 
 @media (max-width: 768px) {
@@ -1028,19 +1065,6 @@ footer {
         gap: 10px 16px;
         padding: 12px 18px;
     }
-    .visitor-counter {
-        margin: 0;
-        min-width: 0;
-    }
-    .visitor-counter p {
-        font-size: 8px;
-        letter-spacing: 1.4px;
-        margin-bottom: 4px;
-    }
-    .visitor-counter img {
-        max-width: 112px;
-        height: auto;
-    }
     .logo { grid-column: 2; grid-row: 1; }
     .nav-links {
         grid-column: 1 / -1;
@@ -1100,15 +1124,9 @@ footer {
 
 <body>
 
+<a class="skip-link" href="#main-content">Skip to content</a>
 <header>
 <nav>
-    <div class="visitor-counter">
-        <p>WEBSITE VISITORS</p>
-        <img
-          src="https://vbr.nathanchung.dev/badge?page_id=msyahril-ram.github.io&text=Visitors&style=for-the-badge&hit=true"
-          alt="Visitors"
-        />
-    </div>
     <a class="logo" href="#" aria-label="M. Syahril Ramadhani - Home">
         <img src="images/logo.png" alt="MSR monogram logo">
     </a>
@@ -1122,6 +1140,7 @@ footer {
 </nav>
 </header>
 
+<main id="main-content">
 <!-- HERO -->
 <section class="hero hero-redesign">
 <div class="hero-glow hero-glow-one"></div>
@@ -1214,6 +1233,7 @@ footer {
                 <span class="project-index">01 / PERSONAL AI</span>
                 <span class="project-status">IN DEVELOPMENT</span>
             </div>
+            <figure class="project-art"><img src="images/projects/jarvis.svg" alt="Personal AI assistant interface concept with voice interaction" loading="lazy" decoding="async"></figure>
             <h3>JARVIS</h3>
             <p class="project-lead">A personal AI assistant built to make everyday computer interaction more natural and useful.</p>
             <div class="project-details">
@@ -1230,14 +1250,15 @@ footer {
                 <span>Python</span><span>Rust exploration</span><span>Voice UI</span><span>Automation</span>
             </div>
             <span class="status">● In Development</span>
-            <a class="hero-button hero-button-secondary" href="https://github.com/msyahril-ram/jarvis-core" target="_blank" rel="noopener noreferrer">View Repository ↗</a>
+            <span class="project-status project-status-private" aria-label="Repository link not publicly displayed">REPOSITORY ACCESS RESTRICTED</span>
         </article>
 
         <article class="project-card project-feature reveal">
             <div class="project-card-top">
-                <span class="project-index">02 / RESEARCH INTELLIGENCE</span>
+                <span class="project-index">02 / DISPLAY TECHNOLOGY</span>
                 <span class="project-status">IN DEVELOPMENT</span>
             </div>
+            <figure class="project-art"><img src="images/projects/ares.svg" alt="Windows screen mirrored to an Android tablet concept" loading="lazy" decoding="async"></figure>
             <h3>ARES</h3>
             <p class="project-lead">A Windows-to-Android display system designed to mirror a PC screen to a tablet, with an extended virtual-display path planned.</p>
             <div class="project-details">
@@ -1254,7 +1275,7 @@ footer {
                 <span>Python</span><span>Flask</span><span>Screen Capture</span><span>Android</span><span>Windows</span>
             </div>
             <span class="status">● In Development</span>
-            <a class="hero-button hero-button-secondary" href="https://github.com/msyahril-ram/ares-core" target="_blank" rel="noopener noreferrer">View Repository ↗</a>
+            <span class="project-status project-status-private" aria-label="Repository link not publicly displayed">REPOSITORY ACCESS RESTRICTED</span>
         </article>
 
 
@@ -1263,6 +1284,7 @@ footer {
                 <span class="project-index">03 / DATA INTELLIGENCE</span>
                 <span class="project-status">IN DEVELOPMENT</span>
             </div>
+            <figure class="project-art"><img src="images/projects/oracle.svg" alt="Data intelligence dashboard concept with analytics and structured records" loading="lazy" decoding="async"></figure>
             <h3>ORACLE</h3>
             <p class="project-lead">A modular data collection and validation system designed to turn authorized sources into structured, auditable datasets.</p>
             <div class="project-details">
@@ -1279,7 +1301,7 @@ footer {
                 <span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>PostGIS</span>
             </div>
             <span class="status">● In Development</span>
-            <a class="hero-button hero-button-secondary" href="https://github.com/msyahril-ram/oracle-core" target="_blank" rel="noopener noreferrer">View Repository ↗</a>
+            <span class="project-status project-status-private" aria-label="Repository link not publicly displayed">REPOSITORY ACCESS RESTRICTED</span>
         </article>
 
         <article class="project-card project-feature reveal">
@@ -1287,6 +1309,7 @@ footer {
                 <span class="project-index">04 / ENGINEERING WORKSPACE</span>
                 <span class="project-status">IN DEVELOPMENT</span>
             </div>
+            <figure class="project-art"><img src="images/projects/nexus.svg" alt="Integrated engineering workspace and workflow dashboard concept" loading="lazy" decoding="async"></figure>
             <h3>PROJECT NEXUS</h3>
             <p class="project-lead">A central engineering workspace coordinating standards, repositories, and development workflows across personal software projects.</p>
             <div class="project-details">
@@ -1303,7 +1326,7 @@ footer {
                 <span>GitHub</span><span>Engineering Standards</span><span>Project Governance</span><span>Coding Agent</span>
             </div>
             <span class="status">● In Development</span>
-            <a class="hero-button hero-button-secondary" href="https://github.com/msyahril-ram/project-nexus" target="_blank" rel="noopener noreferrer">View Repository ↗</a>
+            <span class="project-status project-status-private" aria-label="Repository link not publicly displayed">REPOSITORY ACCESS RESTRICTED</span>
         </article>
     </div>
 </div>
@@ -1581,20 +1604,22 @@ footer {
 
         <p>
             Instagram:
-            <a href="https://instagram.com/msyahrilr_" target="_blank">
+            <a href="https://instagram.com/msyahrilr_" target="_blank" rel="noopener noreferrer">
                 @msyahrilr_
             </a>
         </p>
 
         <p>
             WhatsApp:
-            <a href="https://wa.me/62816281120" target="_blank">
+            <a href="https://wa.me/62816281120" target="_blank" rel="noopener noreferrer">
                 Chat with me
             </a>
         </p>
     </div>
 </div>
 </section>
+
+</main>
 
 <!-- FOOTER -->
 
@@ -1656,6 +1681,54 @@ function toggleSound(button) {
         });
     }, { threshold: 0.15, rootMargin: "120px 0px" });
     videos.forEach(video => playbackObserver.observe(video));
+})();
+
+// Keep the gold navigation marker in sync with the section in view.
+(function () {
+    const nav = document.querySelector(".nav-links");
+    const links = Array.from(document.querySelectorAll('.nav-links a[href^="#"]'));
+    const sections = links
+        .map(link => document.querySelector(link.getAttribute("href")))
+        .filter(Boolean);
+
+    if (!nav || !links.length || !sections.length) return;
+
+    const setActiveLink = (sectionId) => {
+        let activeLink = null;
+        links.forEach(link => {
+            const isActive = link.getAttribute("href") === "#" + sectionId;
+            link.classList.toggle("is-active", isActive);
+            if (isActive) {
+                link.setAttribute("aria-current", "location");
+                activeLink = link;
+            } else {
+                link.removeAttribute("aria-current");
+            }
+        });
+
+        // On narrow screens, keep the active item visible in the horizontal menu.
+        if (activeLink && window.matchMedia("(max-width: 768px)").matches) {
+            const navRect = nav.getBoundingClientRect();
+            const linkRect = activeLink.getBoundingClientRect();
+            const targetLeft = nav.scrollLeft + linkRect.left - navRect.left
+                - (nav.clientWidth - linkRect.width) / 2;
+            nav.scrollTo({ left: Math.max(0, targetLeft), behavior: "smooth" });
+        }
+    };
+
+    if (!("IntersectionObserver" in window)) return;
+
+    const sectionObserver = new IntersectionObserver((entries) => {
+        const visible = entries
+            .filter(entry => entry.isIntersecting)
+            .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+        if (visible.length) setActiveLink(visible[0].target.id);
+    }, {
+        rootMargin: "-20% 0px -60% 0px",
+        threshold: [0, 0.15, 0.3, 0.5, 0.75]
+    });
+
+    sections.forEach(section => sectionObserver.observe(section));
 })();
 
 // Scroll reveal: gracefully falls back to visible content if unsupported.

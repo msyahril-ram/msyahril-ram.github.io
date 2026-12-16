@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+<title id="title">ARES Windows to Android display system</title><desc id="desc">Abstract black and gold technology illustration for ARES Windows to Android display system.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#20201e"/><stop offset=".55" stop-color="#0b0c0d"/><stop offset="1" stop-color="#17130c"/></linearGradient>
+ <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#f5df9a"/><stop offset=".5" stop-color="#c9a85a"/><stop offset="1" stop-color="#795a25"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#c9a85a" stop-opacity=".35"/><stop offset="1" stop-color="#c9a85a" stop-opacity="0"/></radialGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="22"/></filter>
+ <filter id="soft"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<rect width="1200" height="620" rx="28" fill="url(#bg)"/>
+<circle cx="920" cy="170" r="300" fill="url(#glow)" filter="url(#blur)"/>
+<path d="M0 500 Q280 410 520 520 T1200 450" fill="none" stroke="#c9a85a" stroke-opacity=".18" stroke-width="2"/>
+<path d="M0 535 Q280 445 520 555 T1200 485" fill="none" stroke="#c9a85a" stroke-opacity=".10" stroke-width="1"/>
+
+<g transform="translate(90 120)">
+ <path d="M40 20h600a24 24 0 0 1 24 24v300H16V44a24 24 0 0 1 24-24Z" fill="#101419" stroke="#9b7c3e" stroke-width="4"/>
+ <rect x="36" y="42" width="568" height="266" rx="9" fill="#171d25"/>
+ <path d="M36 230 Q180 110 300 205 T604 145V308H36Z" fill="#c9a85a" opacity=".13"/>
+ <path d="M36 230 Q180 110 300 205 T604 145" fill="none" stroke="url(#gold)" stroke-width="5"/>
+ <path d="M0 344h688l-42 32H42Z" fill="#38332a" stroke="#9b7c3e" stroke-width="2"/>
+</g>
+<g transform="translate(800 185)">
+ <rect x="0" y="0" width="205" height="330" rx="28" fill="#0d1015" stroke="url(#gold)" stroke-width="5"/>
+ <rect x="13" y="22" width="179" height="286" rx="17" fill="#171d25"/>
+ <path d="M13 205 Q80 140 192 180V308H13Z" fill="#c9a85a" opacity=".16"/>
+ <path d="M13 205 Q80 140 192 180" fill="none" stroke="url(#gold)" stroke-width="4"/>
+ <circle cx="102" cy="319" r="5" fill="#c9a85a"/>
+</g>
+<path d="M720 290 C760 290 770 290 790 290" fill="none" stroke="#c9a85a" stroke-width="3" stroke-dasharray="8 10"/>
+<circle cx="754" cy="290" r="8" fill="#c9a85a"/>
+<g fill="#c9a85a" opacity=".8"><circle cx="710" cy="290" r="3"/><circle cx="780" cy="290" r="3"/></g>
+
+<rect x="18" y="18" width="1164" height="584" rx="20" fill="none" stroke="#c9a85a" stroke-opacity=".22"/>
+</svg>
