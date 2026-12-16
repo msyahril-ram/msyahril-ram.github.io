@@ -5,7 +5,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="description" content="M. Syahril Ramadhani - Personal Portfolio">
+<meta name="description" content="M. Syahril Ramadhani, S.Tr.Kom. — banking professional building projects in AI, software, data intelligence, and creative technology.">
+<meta name="theme-color" content="#090909">
+<meta property="og:type" content="website">
+<meta property="og:title" content="M. Syahril Ramadhani, S.Tr.Kom. | Portfolio">
+<meta property="og:description" content="Banking, technology, research, and independent software projects.">
+<meta property="og:url" content="https://msyahril-ram.github.io/">
+<meta property="og:image" content="https://msyahril-ram.github.io/images/profile.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="M. Syahril Ramadhani | Portfolio">
+<meta name="twitter:description" content="Banking, technology, research, and independent software projects.">
+<meta name="twitter:image" content="https://msyahril-ram.github.io/images/profile.jpg">
+<link rel="canonical" href="https://msyahril-ram.github.io/">
 <link rel="icon" type="image/png" href="images/logo.png">
 <title>M. Syahril Ramadhani, S.Tr.Kom. | Portfolio</title>
 
@@ -30,6 +41,27 @@ body {
 a {
     color: inherit;
     text-decoration: none;
+}
+
+a:focus-visible, button:focus-visible {
+    outline: 2px solid #c9ad70;
+    outline-offset: 4px;
+}
+
+.skip-link {
+    position: fixed;
+    z-index: 1000;
+    top: 12px;
+    left: 12px;
+    padding: 10px 14px;
+    color: #090909;
+    background: #c9ad70;
+    transform: translateY(-160%);
+    transition: transform 180ms ease;
+}
+
+.skip-link:focus {
+    transform: translateY(0);
 }
 
 header {
@@ -1100,6 +1132,7 @@ footer {
 
 <body>
 
+<a class="skip-link" href="#main-content">Skip to content</a>
 <header>
 <nav>
     <div class="visitor-counter">
@@ -1122,6 +1155,7 @@ footer {
 </nav>
 </header>
 
+<main id="main-content">
 <!-- HERO -->
 <section class="hero hero-redesign">
 <div class="hero-glow hero-glow-one"></div>
@@ -1235,7 +1269,7 @@ footer {
 
         <article class="project-card project-feature reveal">
             <div class="project-card-top">
-                <span class="project-index">02 / RESEARCH INTELLIGENCE</span>
+                <span class="project-index">02 / DISPLAY TECHNOLOGY</span>
                 <span class="project-status">IN DEVELOPMENT</span>
             </div>
             <h3>ARES</h3>
@@ -1581,20 +1615,22 @@ footer {
 
         <p>
             Instagram:
-            <a href="https://instagram.com/msyahrilr_" target="_blank">
+            <a href="https://instagram.com/msyahrilr_" target="_blank" rel="noopener noreferrer">
                 @msyahrilr_
             </a>
         </p>
 
         <p>
             WhatsApp:
-            <a href="https://wa.me/62816281120" target="_blank">
+            <a href="https://wa.me/62816281120" target="_blank" rel="noopener noreferrer">
                 Chat with me
             </a>
         </p>
     </div>
 </div>
 </section>
+
+</main>
 
 <!-- FOOTER -->
 
