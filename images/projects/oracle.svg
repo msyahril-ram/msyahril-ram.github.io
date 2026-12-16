@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+<title id="title">ORACLE data intelligence system</title><desc id="desc">Abstract black and gold technology illustration for ORACLE data intelligence system.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#20201e"/><stop offset=".55" stop-color="#0b0c0d"/><stop offset="1" stop-color="#17130c"/></linearGradient>
+ <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#f5df9a"/><stop offset=".5" stop-color="#c9a85a"/><stop offset="1" stop-color="#795a25"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#c9a85a" stop-opacity=".35"/><stop offset="1" stop-color="#c9a85a" stop-opacity="0"/></radialGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="22"/></filter>
+ <filter id="soft"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<rect width="1200" height="620" rx="28" fill="url(#bg)"/>
+<circle cx="920" cy="170" r="300" fill="url(#glow)" filter="url(#blur)"/>
+<path d="M0 500 Q280 410 520 520 T1200 450" fill="none" stroke="#c9a85a" stroke-opacity=".18" stroke-width="2"/>
+<path d="M0 535 Q280 445 520 555 T1200 485" fill="none" stroke="#c9a85a" stroke-opacity=".10" stroke-width="1"/>
+
+<g transform="translate(100 105)">
+ <rect width="1000" height="410" rx="22" fill="#0e1216" stroke="#6d5932" stroke-width="3"/>
+ <rect x="22" y="22" width="210" height="366" rx="12" fill="#171a1d" stroke="#403522"/>
+ <g fill="#c9a85a" opacity=".85"><circle cx="54" cy="65" r="8"/><circle cx="54" cy="120" r="8"/><circle cx="54" cy="175" r="8"/><circle cx="54" cy="230" r="8"/></g>
+ <g stroke="#777064" stroke-width="4" stroke-linecap="round"><path d="M78 65h112M78 120h90M78 175h120M78 230h85"/></g>
+ <rect x="260" y="22" width="710" height="190" rx="12" fill="#14191e" stroke="#38352e"/>
+ <path d="M290 172 L360 140 425 150 495 90 560 120 635 66 705 93 775 48 850 70 930 35" fill="none" stroke="url(#gold)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M290 172 L360 140 425 150 495 90 560 120 635 66 705 93 775 48 850 70 930 35V190H290Z" fill="#c9a85a" opacity=".10"/>
+ <g stroke="#49443a" stroke-dasharray="4 8"><path d="M290 70h640M290 120h640M290 170h640"/></g>
+ <rect x="260" y="232" width="330" height="156" rx="12" fill="#151a1e" stroke="#38352e"/>
+ <g fill="#c9a85a"><rect x="300" y="320" width="34" height="42" rx="4"/><rect x="360" y="285" width="34" height="77" rx="4" opacity=".8"/><rect x="420" y="260" width="34" height="102" rx="4" opacity=".65"/><rect x="480" y="300" width="34" height="62" rx="4" opacity=".9"/></g>
+ <rect x="610" y="232" width="360" height="156" rx="12" fill="#151a1e" stroke="#38352e"/>
+ <g fill="none" stroke="#c9a85a" stroke-width="3"><ellipse cx="790" cy="275" rx="65" ry="20"/><path d="M725 275v65c0 28 130 28 130 0v-65M725 308c0 27 130 27 130 0"/></g>
+</g>
+
+<rect x="18" y="18" width="1164" height="584" rx="20" fill="none" stroke="#c9a85a" stroke-opacity=".22"/>
+</svg>
