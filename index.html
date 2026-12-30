@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="description" content="M. Syahril Ramadhani, S.Tr.Kom. — banking professional building projects in AI, software, data intelligence, and creative technology.">
-<meta name="theme-color" content="#090909">
+<meta name="theme-color" content="#0e1526">
 <meta property="og:type" content="website">
 <meta property="og:title" content="M. Syahril Ramadhani, S.Tr.Kom. | Portfolio">
 <meta property="og:description" content="Banking, technology, research, and independent software projects.">
@@ -17,1621 +17,172 @@
 <meta name="twitter:description" content="Banking, technology, research, and independent software projects.">
 <meta name="twitter:image" content="https://msyahril-ram.github.io/images/profile.jpg">
 <link rel="canonical" href="https://msyahril-ram.github.io/">
-<link rel="icon" type="image/png" href="images/logo.png">
+<link rel="icon" type="image/png" href="images/logo-160.png">
 <title>M. Syahril Ramadhani, S.Tr.Kom. | Portfolio</title>
 
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    background: #090909;
-    color: #f5f5f5;
-    font-family: Arial, Helvetica, sans-serif;
-    line-height: 1.7;
-}
-
-a {
-    color: inherit;
-    text-decoration: none;
-}
-
-a:focus-visible, button:focus-visible {
-    outline: 2px solid #c9ad70;
-    outline-offset: 4px;
-}
-
-.skip-link {
-    position: fixed;
-    z-index: 1000;
-    top: 12px;
-    left: 12px;
-    padding: 10px 14px;
-    color: #090909;
-    background: #c9ad70;
-    transform: translateY(-160%);
-    transition: transform 180ms ease;
-}
-
-.skip-link:focus {
-    transform: translateY(0);
-}
-
-header {
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    background: rgba(9,9,9,.95);
-    border-bottom: 1px solid #252525;
-}
-
-nav {
-    max-width: 1200px;
-    margin: auto;
-    padding: 18px 30px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.logo {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex: 0 0 auto;
-    width: 52px;
-    height: 52px;
-}
-
-.logo img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    max-width: 52px;
-    max-height: 52px;
-    object-fit: contain;
-}
-
-.nav-links {
-    display: flex;
-    gap: 28px;
-    font-size: 13px;
-    color: #aaa;
-}
-
-.nav-links a:hover {
-    color: white;
-}
-
-section {
-    padding: 90px 30px;
-    border-bottom: 1px solid #222;
-}
-
-.container {
-    max-width: 1100px;
-    margin: auto;
-}
-
-.eyebrow {
-    color: #777;
-    font-size: 10px;
-    letter-spacing: 4px;
-    margin-bottom: 15px;
-}
-
-h2 {
-    font-size: 30px;
-    margin-bottom: 22px;
-}
-
-p {
-    color: #aaa;
-    font-size: 14px;
-    margin-bottom: 16px;
-}
-
-
-/* SUBTLE MOTION & INTERACTIONS */
-
-:root {
-    --motion-fast: 180ms ease;
-    --motion-smooth: 420ms cubic-bezier(.2,.7,.2,1);
-}
-
-a, button, .project-card, .video-card, .skill, .hero-image img, .logo img {
-    transition:
-        color var(--motion-fast),
-        background-color var(--motion-fast),
-        border-color var(--motion-fast),
-        transform var(--motion-smooth),
-        box-shadow var(--motion-smooth),
-        opacity var(--motion-smooth);
-}
-
-.nav-links a {
-    position: relative;
-    padding-bottom: 5px;
-}
-
-.nav-links a::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    bottom: 0;
-    width: 100%;
-    height: 1px;
-    background: #c9a85a;
-    transform: scaleX(0);
-    transform-origin: right;
-    transition: transform 240ms ease;
-}
-
-.nav-links a:hover::after,
-.nav-links a.is-active::after {
-    transform: scaleX(1);
-    transform-origin: left;
-}
-
-.nav-links a.is-active {
-    color: #f5f5f5;
-}
-
-.logo img {
-    filter: drop-shadow(0 0 0 rgba(201,168,90,0));
-}
-
-.logo:hover img {
-    transform: translateY(-2px);
-    filter: drop-shadow(0 0 8px rgba(201,168,90,.28));
-}
-
-.hero-image img:hover {
-    transform: translateY(-4px);
-    border-color: rgba(201,168,90,.55);
-    box-shadow: 0 14px 38px rgba(0,0,0,.28);
-}
-
-.hero-button {
-    transition: background-color var(--motion-fast), color var(--motion-fast),
-                border-color var(--motion-fast), transform var(--motion-fast);
-}
-
-.hero-button:hover {
-    transform: translateY(-2px);
-    border-color: #c9a85a;
-}
-
-.project-card:hover,
-.video-card:hover {
-    transform: translateY(-5px);
-    border-color: rgba(201,168,90,.48);
-    box-shadow: 0 14px 34px rgba(0,0,0,.24);
-}
-
-.skill:hover {
-    color: #f2d58d;
-    border-color: rgba(201,168,90,.65);
-    transform: translateY(-2px);
-}
-
-.video-card {
-    will-change: transform;
-}
-
-.video-frame video {
-    transition: filter var(--motion-smooth);
-}
-
-.video-card:hover .video-frame video {
-    filter: brightness(1.06);
-}
-
-/* Elements gently appear as the visitor scrolls. */
-.reveal {
-    opacity: 0;
-    transform: translateY(18px);
-    transition: opacity 650ms ease, transform 650ms cubic-bezier(.2,.7,.2,1);
-}
-
-.reveal.is-visible {
-    opacity: 1;
-    transform: translateY(0);
-}
-
-@media (prefers-reduced-motion: reduce) {
-    html {
-        scroll-behavior: auto;
-    }
-
-    *, *::before, *::after {
-        animation-duration: .01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: .01ms !important;
-    }
-
-    .reveal {
-        opacity: 1;
-        transform: none;
-    }
-}
-
-
-/* HERO */
-
-.hero {
-    min-height: 510px;
-    display: flex;
-    align-items: center;
-}
-
-.hero-content {
-    max-width: 1100px;
-    width: 100%;
-    margin: auto;
-    display: grid;
-    grid-template-columns: 1.4fr .8fr;
-    align-items: center;
-    gap: 60px;
-}
-
-.hero h1 {
-    font-size: clamp(38px, 6vw, 68px);
-    line-height: 1.12;
-    letter-spacing: -2px;
-    margin-bottom: 25px;
-}
-
-.hero h1 span {
-    color: #888;
-}
-
-.hero-image {
-    width: 100%;
-    max-width: 330px;
-    justify-self: end;
-}
-
-.hero-image img {
-    width: 100%;
-    border-radius: 10px;
-    border: 1px solid #333;
-    display: block;
-}
-
-.hero-button {
-    display: inline-block;
-    border: 1px solid #666;
-    padding: 11px 22px;
-    margin-top: 10px;
-    font-size: 12px;
-}
-
-.hero-button:hover {
-    background: white;
-    color: black;
-}
-
-
-/* HERO REDESIGN — EDITORIAL INTRO */
-.hero-redesign {
-    position: relative;
-    isolation: isolate;
-    min-height: 650px;
-    padding-top: 105px;
-    padding-bottom: 105px;
-    overflow: hidden;
-    background:
-        linear-gradient(115deg, rgba(201,168,90,.035), transparent 48%),
-        #090909;
-}
-.hero-redesign .hero-content {
-    position: relative;
-    z-index: 2;
-    grid-template-columns: minmax(0, 1.18fr) minmax(300px, .82fr);
-    gap: clamp(42px, 7vw, 92px);
-}
-.hero-copy { max-width: 650px; }
-.hero-kicker {
-    display: flex;
-    align-items: center;
-    gap: 11px;
-    color: #c9ad70;
-    font-size: 9px;
-    font-weight: 700;
-    letter-spacing: 2.8px;
-    margin-bottom: 42px;
-}
-.hero-kicker-dot {
-    width: 6px;
-    height: 6px;
-    border-radius: 50%;
-    background: #c9ad70;
-    box-shadow: 0 0 12px rgba(201,168,90,.65);
-}
-.hero-kicker-line {
-    display: inline-block;
-    width: 34px;
-    height: 1px;
-    background: #51452e;
-}
-.hero-overline {
-    color: #858585;
-    font-size: 10px;
-    font-weight: 700;
-    letter-spacing: 3px;
-    margin-bottom: 17px;
-}
-.hero-redesign h1 {
-    max-width: 720px;
-    font-size: clamp(54px, 7.2vw, 88px);
-    line-height: .99;
-    letter-spacing: -5px;
-    font-weight: 700;
-    margin: 0 0 28px;
-}
-.hero-redesign h1 span {
-    color: #c9ad70;
-}
-.hero-description {
-    max-width: 510px;
-    color: #a5a5a5;
-    font-size: 15px;
-    line-height: 1.9;
-    margin-bottom: 27px;
-}
-.hero-description strong {
-    color: #ededed;
-    font-weight: 600;
-}
-.hero-actions {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 12px;
-}
-.hero-redesign .hero-button {
-    min-height: 46px;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 15px;
-    padding: 0 20px;
-    margin-top: 0;
-    border-radius: 3px;
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: .35px;
-}
-.hero-button-primary {
-    color: #101010;
-    background: #c9ad70;
-    border-color: #c9ad70;
-}
-.hero-button-primary:hover {
-    color: #090909;
-    background: #e0c78e;
-    border-color: #e0c78e;
-}
-.hero-button-secondary {
-    color: #d0d0d0;
-    border-color: #454545;
-    background: rgba(255,255,255,.015);
-}
-.hero-button-secondary:hover {
-    color: #fff;
-    background: rgba(255,255,255,.06);
-}
-.hero-footnote {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    color: #666;
-    font-size: 10px;
-    letter-spacing: .7px;
-    margin-top: 58px;
-}
-.hero-footnote-rule {
-    width: 27px;
-    height: 1px;
-    background: #806c43;
-}
-.hero-visual {
-    position: relative;
-    width: 100%;
-    max-width: 390px;
-    justify-self: end;
-    padding: 18px 18px 35px 0;
-}
-.hero-image-frame {
-    position: relative;
-    z-index: 2;
-    width: 100%;
-    padding: 10px;
-    border: 1px solid rgba(201,168,90,.35);
-    background: linear-gradient(145deg, rgba(201,168,90,.09), rgba(255,255,255,.015) 45%, rgba(0,0,0,.2));
-    box-shadow: 0 25px 75px rgba(0,0,0,.48);
-}
-.hero-image-frame img {
-    display: block;
-    width: 100%;
-    aspect-ratio: 4 / 5;
-    object-fit: cover;
-    object-position: center;
-    border: 0;
-    border-radius: 1px;
-    filter: saturate(.82) contrast(1.04);
-}
-.hero-image-caption {
-    display: flex;
-    justify-content: space-between;
-    gap: 10px;
-    padding: 13px 4px 2px;
-    color: #8a8a8a;
-    font-size: 8px;
-    letter-spacing: 1.5px;
-}
-.hero-caption-index { color: #c9ad70; }
-.hero-image-accent {
-    position: absolute;
-    z-index: -1;
-    top: -10px;
-    right: -10px;
-    width: 45%;    height: 38%;
-    border-top: 1px solid #c9ad70;
-    border-right: 1px solid #c9ad70;
-    opacity: .75;
-}
-.hero-orbit {
-    position: absolute;
-    z-index: 1;
-    border: 1px solid rgba(201,168,90,.12);
-    border-radius: 50%;
-    pointer-events: none;
-}
-.hero-orbit-one {
-    width: 430px;
-    height: 430px;
-    top: -28px;
-    right: -115px;
-}
-.hero-orbit-two {
-    width: 510px;
-    height: 510px;
-    top: -68px;
-    right: -155px;
-    border-style: dashed;
-    opacity: .45;
-}
-.hero-side-note {
-    position: absolute;
-    z-index: 3;
-    right: -24px;
-    bottom: 105px;
-    writing-mode: vertical-rl;
-    color: #6c6c6c;
-    font-size: 8px;
-    letter-spacing: 2.6px;
-}
-.hero-glow {
-    position: absolute;
-    z-index: -1;
-    border-radius: 50%;
-    pointer-events: none;
-    filter: blur(2px);
-}
-.hero-glow-one {
-    width: 440px;
-    height: 440px;
-    top: -220px;
-    left: -190px;
-    background: radial-gradient(circle, rgba(201,168,90,.075), transparent 68%);
-}
-.hero-glow-two {
-    width: 520px;
-    height: 520px;
-    right: -300px;
-    bottom: -310px;
-    background: radial-gradient(circle, rgba(201,168,90,.055), transparent 70%);
-}
-
-/* ABOUT */
-
-.about-content {
-    max-width: 650px;
-}
-
-/* PROJECTS */
-
-.project-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 18px;
-}
-
-.project-card {
-    padding: 25px;
-    background: #151515;
-    border: 1px solid #292929;
-    border-radius: 9px;
-}
-
-.project-card h3 {
-    margin-bottom: 10px;
-}
-
-.project-card p {
-    font-size: 13px;
-}
-
-.status {
-    color: #bbb;
-    font-size: 11px;
-}
-
-/* PROJECT SHOWCASE — CLEARER PROJECT STORIES */
-.project-grid {
-    align-items: stretch;
-    gap: 22px;
-}
-.project-card.project-feature {
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    min-height: 100%;
-    padding: clamp(22px, 3vw, 32px);
-    overflow: hidden;
-    background:
-        radial-gradient(circle at 100% 0%, rgba(201,168,90,.075), transparent 42%),
-        linear-gradient(145deg, #191919, #101010 76%);
-    border: 1px solid #303030;
-    border-radius: 13px;
-}
-.project-card.project-feature::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 24px;
-    right: 24px;
-    height: 1px;
-    background: linear-gradient(90deg, transparent, rgba(201,168,90,.65), transparent);
-}
-.project-art {
-    width: 100%;
-    margin: 0 0 22px;
-    overflow: hidden;
-    border: 1px solid rgba(201,168,90,.28);
-    border-radius: 10px;
-    background: #0b0c0d;
-    aspect-ratio: 16 / 8;
-}
-.project-art img { display:block; width:100%; height:100%; object-fit:cover; }
-.project-card-top {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin-bottom: 27px;
-}
-.project-index, .project-status, .project-detail-label {
-    font-size: 8px;
-    letter-spacing: 1.6px;
-    font-weight: 700;
-}
-.project-index { color: #c9ad70; }
-.project-status {
-    color: #a8a8a8;
-    border: 1px solid #454545;
-    border-radius: 30px;
-    padding: 5px 9px;
-}
-.project-card.project-feature h3 {
-    font-size: 27px;
-    letter-spacing: -.6px;
-    margin-bottom: 9px;
-}
-.project-lead {
-    color: #c0c0c0;
-    font-size: 13px;
-    line-height: 1.75;
-    min-height: 68px;
-}
-.project-details {
-    display: grid;
-    gap: 17px;
-    margin: 12px 0 22px;
-}
-.project-detail-label { color: #c9ad70; }
-.project-details p {
-    color: #858585;
-    font-size: 12px;
-    line-height: 1.7;
-    margin: 5px 0 0;
-}
-.project-tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 7px;
-    margin-top: auto;
-    margin-bottom: 20px;
-}
-.project-tags span {
-    color: #bcbcbc;
-    background: rgba(255,255,255,.035);
-    border: 1px solid #363636;
-    border-radius: 30px;
-    padding: 5px 9px;
-    font-size: 9px;
-}
-.project-card.project-feature .status {
-    color: #c9ad70;
-    font-size: 9px;
-    letter-spacing: .6px;
-}
-
-/* SKILLS */
-
-.skills-list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-}
-
-.skill {
-    padding: 10px 18px;
-    border: 1px solid #333;
-    border-radius: 30px;
-    color: #ccc;
-    font-size: 12px;
-}
-
-/* AI CREATIVE LAB */
-
-.ai-lab-intro {
-    margin-bottom: 35px;
-    max-width: 650px;
-}
-
-.video-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 22px;
-}
-
-.video-card {
-    background: #151515;
-    border: 1px solid #292929;
-    border-radius: 12px;
-    overflow: hidden;
-    min-width: 0;
-}
-
-.video-frame {
-    width: 100%;
-    background: #050505;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.video-frame.landscape {
-    aspect-ratio: 16 / 9;
-}
-
-.video-frame.portrait {
-    aspect-ratio: 9 / 16;
-}
-
-.video-frame video {
-    width: 100%;
-    height: 100%;
-    display: block;
-    object-fit: contain;
-    background: #050505;
-}
-
-.video-info {
-    padding: 15px;
-}
-
-.video-info h3 {
-    font-size: 14px;
-    margin-bottom: 4px;
-}
-
-.video-info p {
-    font-size: 11px;
-    margin: 0;
-}
-
-.video-label {
-    display: inline-block;
-    font-size: 9px;
-    color: #aaa;
-    border: 1px solid #444;
-    border-radius: 20px;
-    padding: 3px 9px;
-    margin-top: 9px;
-}
-
-
-/* AI CREATIVE LAB — EDITORIAL GALLERY POLISH */
-
-#ai-lab {
-    position: relative;
-    overflow: hidden;
-}
-
-#ai-lab::before {
-    content: "";
-    position: absolute;
-    width: 420px;
-    height: 420px;
-    top: 80px;
-    right: -230px;
-    border-radius: 50%;
-    background: radial-gradient(circle, rgba(201,168,90,.075), transparent 68%);
-    pointer-events: none;
-}
-
-#ai-lab .container {
-    position: relative;
-    z-index: 1;
-}
-
-#ai-lab h2 {
-    letter-spacing: -1px;
-}
-
-.ai-lab-intro {
-    max-width: 620px;
-    margin-bottom: 38px;
-}
-
-.video-grid {
-    align-items: start;
-    gap: 24px;
-}
-
-.video-card {
-    position: relative;
-    background: linear-gradient(155deg, #191919, #101010 72%);
-    border: 1px solid #303030;
-    border-radius: 14px;
-    box-shadow: 0 8px 24px rgba(0,0,0,.16);
-}
-
-.video-card::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 18px;
-    right: 18px;
-    height: 1px;
-    background: linear-gradient(90deg, transparent, rgba(201,168,90,.55), transparent);
-    opacity: .65;
-    z-index: 2;
-    pointer-events: none;
-}
-
-.video-frame {
-    position: relative;
-    overflow: hidden;
-    background:
-        radial-gradient(circle at 50% 40%, rgba(201,168,90,.07), transparent 55%),
-        #050505;
-}
-
-.video-frame video {
-    position: relative;
-    z-index: 1;
-}
-
-.video-info {
-    padding: 17px 17px 18px;
-    border-top: 1px solid rgba(255,255,255,.045);
-}
-
-.video-info h3 {
-    font-size: 13px;
-    font-weight: 700;
-    letter-spacing: .7px;
-    color: #f0f0f0;
-}
-
-.video-info p {
-    color: #858585;
-    line-height: 1.55;
-}
-
-.video-label {
-    color: #c9ad70;
-    border-color: rgba(201,168,90,.32);
-    background: rgba(201,168,90,.055);
-    letter-spacing: 1.1px;
-    font-size: 8px;
-    padding: 4px 10px;
-}
-
-.sound-toggle {
-    backdrop-filter: blur(8px);
-    border-color: rgba(201,168,90,.38);
-}
-
-.sound-toggle:hover {
-    background: rgba(201,168,90,.9);
-    color: #090909;
-    border-color: #c9a85a;
-    transform: scale(1.06);
-}
-
-@media (max-width: 768px) {
-    .video-grid {
-        gap: 16px;
-    }
-
-    .video-info {
-        padding: 13px;
-    }
-}
-
-@media (max-width: 480px) {
-    .video-grid {
-        gap: 14px;
-    }
-}
-
-
-/* CONTACT */
-
-.contact-info a {
-    color: white;
-}
-
-.contact-info a:hover {
-    text-decoration: underline;
-}
-
-/* FOOTER */
-
-footer {
-    padding: 35px 30px;
-    text-align: center;
-    color: #666;
-    font-size: 11px;
-}
-
-/* RESPONSIVE */
-
-@media (max-width: 768px) {
-    nav {
-        padding: 15px 20px;
-    }
-
-    .nav-links {
-        gap: 12px;
-        font-size: 11px;
-    }
-
-    section {
-        padding: 65px 22px;
-    }
-
-    .hero-content {
-        grid-template-columns: 1fr;
-        gap: 35px;
-    }
-
-    .hero-image {
-        justify-self: start;
-        max-width: 260px;
-    }
-    .video-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 12px;
-    }
-
-    .project-grid {
-        grid-template-columns: 1fr;
-    }
-}
-
-@media (max-width: 480px) {
-    nav {
-        flex-direction: column;
-        gap: 12px;
-    }
-
-    .logo {
-        width: 44px;
-        height: 44px;
-    }
-
-    .logo img {
-        max-width: 44px;
-        max-height: 44px;
-    }
-
-    .nav-links {
-        gap: 18px;
-    }
-
-    .video-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .hero h1 {
-        font-size: 42px;
-    }
-}
-
-.video-frame {
-    position: relative;
-}
-
-.video-frame video {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-}
-
-.sound-toggle {
-    position: absolute;
-    right: 10px;
-    bottom: 10px;
-    width: 38px;
-    height: 38px;
-    border: 1px solid #555;
-    border-radius: 50%;
-    background: rgba(0,0,0,.8);
-    color: white;
-    cursor: pointer;
-    font-size: 17px;
-    z-index: 5;
-}
-
-
-/* HERO REDESIGN RESPONSIVE */
-@media (max-width: 900px) {
-    .hero-redesign {
-        min-height: auto;
-        padding-top: 82px;
-        padding-bottom: 82px;
-    }
-    .hero-redesign .hero-content {
-        grid-template-columns: minmax(0, 1fr) minmax(250px, .78fr);
-        gap: 36px;
-    }
-    .hero-redesign h1 {
-        font-size: clamp(48px, 7vw, 66px);
-        letter-spacing: -3px;
-    }
-    .hero-visual { max-width: 310px; }
-    .hero-orbit-one { width: 350px; height: 350px; }
-    .hero-orbit-two { width: 420px; height: 420px; }
-}
-@media (max-width: 768px) {
-    .hero-redesign { padding-top: 68px; padding-bottom: 72px; }
-    .hero-redesign .hero-content {
-        grid-template-columns: 1fr;
-        gap: 48px;
-    }
-    .hero-kicker { margin-bottom: 32px; }
-    .hero-redesign h1 {
-        font-size: clamp(52px, 10vw, 76px);
-        letter-spacing: -3px;
-    }
-    .hero-description { font-size: 14px; }
-    .hero-footnote { margin-top: 38px; }
-    .hero-visual {
-        justify-self: center;
-        max-width: min(360px, 82%);
-        margin-right: 12px;
-    }
-    .hero-side-note { right: -25px; }
-}
-@media (max-width: 480px) {
-    .hero-redesign { padding: 58px 22px 62px; }
-    .hero-kicker { font-size: 8px; letter-spacing: 2px; margin-bottom: 27px; }
-    .hero-redesign h1 {
-        font-size: clamp(46px, 13vw, 60px);
-        letter-spacing: -2.5px;
-        margin-bottom: 22px;
-    }
-    .hero-description { font-size: 13px; line-height: 1.8; }
-    .hero-actions { align-items: stretch; }
-    .hero-redesign .hero-button { min-height: 44px; padding: 0 15px; }
-    .hero-footnote { font-size: 9px; margin-top: 32px; }
-    .hero-visual { max-width: 84%; }
-    .hero-orbit-one { width: 290px; height: 290px; right: -82px; }
-    .hero-orbit-two { width: 350px; height: 350px; right: -112px; }
-}
-
-
-/* MOBILE EXPERIENCE — COMPACT NAVIGATION & TOUCH-FRIENDLY LAYOUT */
-@media (max-width: 768px) {
-    nav {
-        display: grid;
-        grid-template-columns: 1fr auto;
-        align-items: center;
-        gap: 10px 16px;
-        padding: 12px 18px;
-    }
-    .logo {
-        grid-column: 1 / -1;
-        grid-row: 1;
-        justify-self: center;
-        margin-inline: auto;
-    }
-    .nav-links {
-        grid-column: 1 / -1;
-        grid-row: 2;
-        display: flex;
-        width: 100%;
-        gap: 22px;
-        overflow-x: auto;
-        overscroll-behavior-x: contain;
-        white-space: nowrap;
-        padding: 3px 0 7px;
-        scrollbar-width: none;
-        -webkit-overflow-scrolling: touch;
-    }
-    .nav-links::-webkit-scrollbar { display: none; }
-    .nav-links a {
-        flex: 0 0 auto;
-        font-size: 11px;
-        padding: 5px 0;
-    }
-    .project-grid { grid-template-columns: 1fr; }
-    .project-lead { min-height: 0; }
-}
-@media (max-width: 480px) {
-    nav {
-        padding: 10px 16px;
-        gap: 8px 12px;
-    }
-    .nav-links { gap: 20px; }
-    section { padding: 58px 18px; }
-    .project-card.project-feature { padding: 22px 19px; }
-    .project-card-top { margin-bottom: 22px; }
-    .video-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 12px;
-    }
-    .video-info { padding: 11px; }
-    .video-info h3 { font-size: 11px; }
-    .video-info p { font-size: 10px; }
-    .video-label { font-size: 7px; padding: 3px 7px; }
-    .sound-toggle {
-        width: 34px;
-        height: 34px;
-        right: 7px;
-        bottom: 7px;
-        font-size: 14px;
-    }
-}
-@media (max-width: 360px) {
-    .video-grid { grid-template-columns: 1fr; }
-    .hero-actions { flex-direction: column; align-items: stretch; }
-    .hero-redesign .hero-button { width: 100%; }
-}
-
+@font-face{font-family:Manrope;src:url(fonts/manrope-latin-wght-normal.woff2) format("woff2");font-weight:200 800;font-display:swap}
+:root{--navy:#0e1526;--navy2:#172138;--gold:#d8b45f;--paper:#f3f5f9;--card:#fff;--ink:#121a2c;--mute:#4f596d;--line:#dde2ec}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--paper);color:var(--ink);font:400 16px/1.65 Manrope,system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img,video{display:block;max-width:100%}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #b78d2e;outline-offset:3px}
+.skip-link{position:fixed;z-index:200;top:10px;left:10px;padding:10px 14px;background:var(--gold);color:var(--navy);transform:translateY(-200%)}
+.skip-link:focus{transform:none}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+header{position:sticky;top:0;z-index:100;background:var(--navy);color:#fff}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.logo img{width:46px;height:46px;border-radius:12px}
+.nav-links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;font-size:14px;font-weight:600}
+.nav-links a{padding:8px 14px;border-radius:99px;color:#b9c2d6;white-space:nowrap;transition:background .2s,color .2s}
+.nav-links a:hover{color:#fff}
+.nav-links a.is-active{background:var(--gold);color:var(--navy)}
+.hero{background:var(--navy);color:#fff;padding:56px 0 88px;border-radius:0 0 40px 40px}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
+h1{font-size:clamp(3rem,8.4vw,6.4rem);line-height:.98;letter-spacing:-.045em;font-weight:800}
+.lead{max-width:34rem;margin:28px 0 32px;font-size:1.1rem;color:#c3cbdd}
+.lead strong{color:#fff}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:99px;font-weight:700;font-size:15px;border:1px solid #47536f;transition:background .2s}
+.btn.primary{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.btn:hover{background:var(--navy2)}
+.btn.primary:hover{background:#ebcb80}
+.portrait-photo{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:220px 220px 24px 24px;border:1px solid #3a4560}
+main>section{padding:96px 0 0}
+h2{font-size:clamp(2rem,4.6vw,3.4rem);line-height:1.05;letter-spacing:-.035em;font-weight:800;margin-bottom:16px}
+.intro{max-width:36rem;color:var(--mute);margin-bottom:36px}
+.split{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px}
+.about-text p{font-size:1.2rem;line-height:1.7;margin-bottom:18px;max-width:40rem}
+.skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;list-style:none}
+.skills li{padding:9px 18px;border-radius:99px;background:var(--card);border:1px solid var(--line);font-weight:600;font-size:14px}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;align-items:start}
+.project{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:12px}
+.project>img{width:100%;aspect-ratio:16/8;object-fit:cover;border-radius:16px;background:var(--navy)}
+.project-body{padding:20px 14px 10px}
+.project h3{font-size:1.75rem;letter-spacing:-.025em;font-weight:800}
+.meta{font-size:13px;color:#7a5a12;font-weight:700;margin-bottom:6px}
+.project p{color:var(--mute);margin-top:6px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0;list-style:none}
+.tags li{font-size:12px;font-weight:600;background:var(--paper);border-radius:99px;padding:4px 11px}
+details{border-top:1px solid var(--line)}
+summary{cursor:pointer;font-weight:700;font-size:14px;padding:14px 0 4px;min-height:44px}
+details h4{font-size:14px;margin-top:10px}
+details p{font-size:14px}
+.restricted{display:block;font-size:12px;color:var(--mute);margin-top:12px}
+.videos{display:grid;gap:16px}
+.videos.land{grid-template-columns:repeat(3,1fr)}
+.videos.port{grid-template-columns:repeat(4,1fr);margin-top:16px}
+.video-frame{position:relative;border-radius:20px;overflow:hidden;background:var(--navy)}
+.land .video-frame{aspect-ratio:16/9}
+.port .video-frame{aspect-ratio:9/16}
+.video-frame video{width:100%;height:100%;object-fit:cover}
+figcaption{font-size:14px;font-weight:700;padding:10px 4px 0}
+.sound-toggle{position:absolute;right:10px;bottom:10px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(14,21,38,.82);color:#fff;font-size:17px;cursor:pointer}
+.contact{background:var(--navy);color:#fff;border-radius:32px;padding:56px 40px;margin-top:96px}
+main>section#contact{padding-top:0}
+.contact p{color:#c3cbdd;max-width:32rem;margin-bottom:28px}
+.contact .email{display:block;margin-top:22px;color:var(--gold);font-weight:700;overflow-wrap:anywhere}
+footer{padding:36px 0;text-align:center;font-size:13px;color:var(--mute)}
+@media(max-width:860px){
+.hero .wrap,.split{grid-template-columns:1fr;gap:36px}
+.hero{padding:32px 0 56px;border-radius:0 0 28px 28px}
+.portrait-photo{max-width:380px;margin-inline:auto}
+.projects{grid-template-columns:1fr}
+.videos.land{grid-template-columns:1fr}
+.videos.port{grid-template-columns:repeat(2,1fr);gap:12px}
+main>section{padding-top:68px}
+.contact{margin-top:68px;padding:40px 22px}
+}
+@media(max-width:560px){nav{flex-direction:column;gap:6px;padding:10px 0}.nav-links{max-width:100%}.nav-links a{padding:6px 10px;font-size:13px}html{scroll-padding-top:116px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
-
 <body>
-
 <a class="skip-link" href="#main-content">Skip to content</a>
-<header>
-<nav>
-    <a class="logo" href="#" aria-label="M. Syahril Ramadhani - Home">
-        <img src="images/logo.png" alt="MSR monogram logo">
-    </a>
-    <div class="nav-links">
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
-        <a href="#ai-lab">AI Lab</a>
-        <a href="#contact">Contact</a>
-    </div>
-</nav>
-</header>
-
+<header><nav class="wrap">
+<a class="logo" href="#" aria-label="M. Syahril Ramadhani, home"><img src="images/logo-160.png" alt="MSR monogram logo" width="46" height="46"></a>
+<div class="nav-links"><a href="#about">About</a><a href="#projects">Projects</a><a href="#ai-lab">AI Lab</a><a href="#contact">Contact</a></div>
+</nav></header>
 <main id="main-content">
-<!-- HERO -->
-<section class="hero hero-redesign">
-<div class="hero-glow hero-glow-one"></div>
-<div class="hero-glow hero-glow-two"></div>
-<div class="hero-content">
-    <div class="hero-copy">
-        <div class="hero-kicker"><span class="hero-kicker-dot"></span> PERSONAL PORTFOLIO <span class="hero-kicker-line"></span> 2026</div>
-
-        <p class="hero-overline">BANKING · TECHNOLOGY · RESEARCH</p>
-
-        <h1>
-            Building what<br>
-            <span>comes next.</span>
-        </h1>
-
-        <p class="hero-description">
-            I'm <strong>M. Syahril Ramadhani, S.Tr.Kom.</strong> —
-            a banking professional exploring the worlds of artificial intelligence,
-            research, and creative technology.
-        </p>
-
-        <div class="hero-actions">
-            <a class="hero-button hero-button-primary" href="#projects">Explore My Work <span aria-hidden="true">↗</span></a>
-            <a class="hero-button hero-button-secondary" href="#about">More About Me</a>
-        </div>
-
-        <div class="hero-footnote">
-            <span class="hero-footnote-rule"></span>
-            <span>Curiosity into capability. Ideas into projects.</span>
-        </div>
-    </div>
-
-    <div class="hero-visual">
-        <div class="hero-image-frame">
-            <div class="hero-image-accent"></div>
-            <img src="images/profile.jpg" alt="Portrait of M. Syahril Ramadhani">
-            <div class="hero-image-caption">
-                <span class="hero-caption-index">MSR / 01</span>
-                <span>IN PROGRESS, ALWAYS.</span>
-            </div>
-        </div>
-        <div class="hero-orbit hero-orbit-one"></div>
-        <div class="hero-orbit hero-orbit-two"></div>
-        <div class="hero-side-note">A LIFE I'M PROUD OF</div>
-    </div>
+<section class="hero" style="padding-top:56px"><div class="wrap">
+<div>
+<h1>Building what comes next.</h1>
+<p class="lead">I'm <strong>M. Syahril Ramadhani, S.Tr.Kom.</strong> I work in banking and explore artificial intelligence, research, and creative technology.</p>
+<div class="actions"><a class="btn primary" href="#projects">See my projects</a><a class="btn" href="#contact">Get in touch</a></div>
 </div>
-</section>
+<img class="portrait-photo" src="images/profile-900.jpg" alt="Portrait of M. Syahril Ramadhani" width="900" height="845">
+</div></section>
 
-<!-- ABOUT -->
-
-<section id="about" class="reveal">
-<div class="container">
-    <div class="eyebrow">INTRODUCTION</div>
-    <h2>About Me</h2>
-
-    <div class="about-content">
-        <p>
-            I'm M. Syahril Ramadhani, S.Tr.Kom.,
-            currently working as a Customer Service Representative
-            at Bank Mandiri.
-        </p>
-
-        <p>
-            Beyond my professional career in banking, I'm interested
-            in technology, research, data analysis, and artificial intelligence.
-        </p>
-
-        <p>
-            I'm continuously developing my technical knowledge
-            and exploring new ideas through personal projects
-            and independent learning.
-        </p>
-    </div>
+<section id="about"><div class="wrap split">
+<h2>About me</h2>
+<div class="about-text">
+<p>I'm currently working as a Customer Service Representative at Bank Mandiri.</p>
+<p>Beyond banking, I'm interested in technology, research, data analysis, and artificial intelligence. I keep developing my technical knowledge through personal projects and independent learning.</p>
+<ul class="skills" aria-label="Skills and interests"><li>Banking &amp; Finance</li><li>Programming</li><li>Data Analysis</li><li>Research &amp; Intelligence</li><li>AI Engineering</li></ul>
 </div>
-</section>
+</div></section>
 
-<!-- PROJECTS -->
-
-<section id="projects" class="reveal">
-<div class="container">
-    <div class="eyebrow">WHAT I'M BUILDING</div>
-    <h2>Selected Projects</h2>
-
-    <p>Personal initiatives focused on technology, artificial intelligence, and research.</p>
-
-    <div class="project-grid" aria-label="Featured personal projects">
-
-        <article class="project-card project-feature reveal">
-            <div class="project-card-top">
-                <span class="project-index">01 / PERSONAL AI</span>
-                <span class="project-status">IN DEVELOPMENT</span>
-            </div>
-            <figure class="project-art"><img src="images/projects/jarvis.svg" alt="Personal AI assistant interface concept with voice interaction" loading="lazy" decoding="async"></figure>
-            <h3>JARVIS</h3>
-            <p class="project-lead">A personal AI assistant built to make everyday computer interaction more natural and useful.</p>
-            <div class="project-details">
-                <div>
-                    <span class="project-detail-label">PURPOSE</span>
-                    <p>Explore voice interaction, desktop assistance, automation, and a more personal AI workflow.</p>
-                </div>
-                <div>
-                    <span class="project-detail-label">CURRENT FOCUS</span>
-                    <p>Rebuilding the foundation step by step, with programming fundamentals and assistant architecture.</p>
-                </div>
-            </div>
-            <div class="project-tags">
-                <span>Python</span><span>Rust exploration</span><span>Voice UI</span><span>Automation</span>
-            </div>
-            <span class="status">● In Development</span>
-            <span class="project-status project-status-private" aria-label="Repository link not publicly displayed">REPOSITORY ACCESS RESTRICTED</span>
-        </article>
-
-        <article class="project-card project-feature reveal">
-            <div class="project-card-top">
-                <span class="project-index">02 / DISPLAY TECHNOLOGY</span>
-                <span class="project-status">IN DEVELOPMENT</span>
-            </div>
-            <figure class="project-art"><img src="images/projects/ares.svg" alt="Windows screen mirrored to an Android tablet concept" loading="lazy" decoding="async"></figure>
-            <h3>ARES</h3>
-            <p class="project-lead">A Windows-to-Android display system designed to mirror a PC screen to a tablet, with an extended virtual-display path planned.</p>
-            <div class="project-details">
-                <div>
-                    <span class="project-detail-label">PURPOSE</span>
-                    <p>Turn an Android tablet into a practical companion display for a Windows workstation.</p>
-                </div>
-                <div>
-                    <span class="project-detail-label">CURRENT FOCUS</span>
-                    <p>Rebuilding the Mirror MVP first, then researching a separate Extended Display implementation.</p>
-                </div>
-            </div>
-            <div class="project-tags">
-                <span>Python</span><span>Flask</span><span>Screen Capture</span><span>Android</span><span>Windows</span>
-            </div>
-            <span class="status">● In Development</span>
-            <span class="project-status project-status-private" aria-label="Repository link not publicly displayed">REPOSITORY ACCESS RESTRICTED</span>
-        </article>
-
-
-        <article class="project-card project-feature reveal">
-            <div class="project-card-top">
-                <span class="project-index">03 / DATA INTELLIGENCE</span>
-                <span class="project-status">IN DEVELOPMENT</span>
-            </div>
-            <figure class="project-art"><img src="images/projects/oracle.svg" alt="Data intelligence dashboard concept with analytics and structured records" loading="lazy" decoding="async"></figure>
-            <h3>ORACLE</h3>
-            <p class="project-lead">A modular data collection and validation system designed to turn authorized sources into structured, auditable datasets.</p>
-            <div class="project-details">
-                <div>
-                    <span class="project-detail-label">PURPOSE</span>
-                    <p>Organize collection workflows, validate incoming information, and maintain traceable records.</p>
-                </div>
-                <div>
-                    <span class="project-detail-label">CURRENT FOCUS</span>
-                    <p>Building the Python API and PostgreSQL foundation, with PostGIS capability planned.</p>
-                </div>
-            </div>
-            <div class="project-tags">
-                <span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>PostGIS</span>
-            </div>
-            <span class="status">● In Development</span>
-            <span class="project-status project-status-private" aria-label="Repository link not publicly displayed">REPOSITORY ACCESS RESTRICTED</span>
-        </article>
-
-        <article class="project-card project-feature reveal">
-            <div class="project-card-top">
-                <span class="project-index">04 / ENGINEERING WORKSPACE</span>
-                <span class="project-status">IN DEVELOPMENT</span>
-            </div>
-            <figure class="project-art"><img src="images/projects/nexus.svg" alt="Integrated engineering workspace and workflow dashboard concept" loading="lazy" decoding="async"></figure>
-            <h3>PROJECT NEXUS</h3>
-            <p class="project-lead">A central engineering workspace coordinating standards, repositories, and development workflows across personal software projects.</p>
-            <div class="project-details">
-                <div>
-                    <span class="project-detail-label">PURPOSE</span>
-                    <p>Bring project documentation, engineering practices, and progress tracking into one ecosystem.</p>
-                </div>
-                <div>
-                    <span class="project-detail-label">CURRENT FOCUS</span>
-                    <p>Establishing shared engineering standards and a consistent plan-code-test-review workflow.</p>
-                </div>
-            </div>
-            <div class="project-tags">
-                <span>GitHub</span><span>Engineering Standards</span><span>Project Governance</span><span>Coding Agent</span>
-            </div>
-            <span class="status">● In Development</span>
-            <span class="project-status project-status-private" aria-label="Repository link not publicly displayed">REPOSITORY ACCESS RESTRICTED</span>
-        </article>
-    </div>
+<section id="projects"><div class="wrap">
+<h2>Selected projects</h2>
+<p class="intro">Personal initiatives in technology, artificial intelligence, and research.</p>
+<div class="projects">
+<article class="project">
+<img src="images/projects/jarvis.svg" alt="Personal AI assistant interface concept with voice interaction" loading="lazy">
+<div class="project-body">
+<div class="meta">Personal AI, in development</div>
+<h3>JARVIS</h3>
+<p>A personal AI assistant built to make everyday computer interaction more natural and useful.</p>
+<ul class="tags"><li>Python</li><li>Rust exploration</li><li>Voice UI</li><li>Automation</li></ul>
+<details><summary>Purpose and current focus</summary><h4>Purpose</h4><p>Explore voice interaction, desktop assistance, automation, and a more personal AI workflow.</p><h4>Current focus</h4><p>Rebuilding the foundation step by step, with programming fundamentals and assistant architecture.</p><span class="restricted">Repository access restricted</span></details>
 </div>
-</section>
-
-<!-- SKILLS -->
-
-<section id="skills" class="reveal">
-<div class="container">
-    <div class="eyebrow">CAPABILITIES</div>
-    <h2>Skills & Interests</h2>
-
-    <div class="skills-list">
-        <span class="skill reveal">Banking & Finance</span>
-        <span class="skill reveal">Programming</span>
-        <span class="skill reveal">Data Analysis</span>
-        <span class="skill reveal">Research & Intelligence</span>
-        <span class="skill reveal">AI Engineering</span>
-    </div>
+</article><article class="project">
+<img src="images/projects/ares.svg" alt="Windows screen mirrored to an Android tablet concept" loading="lazy">
+<div class="project-body">
+<div class="meta">Display technology, in development</div>
+<h3>ARES</h3>
+<p>A Windows-to-Android display system designed to mirror a PC screen to a tablet, with an extended virtual-display path planned.</p>
+<ul class="tags"><li>Python</li><li>Flask</li><li>Screen Capture</li><li>Android</li><li>Windows</li></ul>
+<details><summary>Purpose and current focus</summary><h4>Purpose</h4><p>Turn an Android tablet into a practical companion display for a Windows workstation.</p><h4>Current focus</h4><p>Rebuilding the Mirror MVP first, then researching a separate Extended Display implementation.</p><span class="restricted">Repository access restricted</span></details>
 </div>
-</section>
-
-<!-- AI CREATIVE LAB -->
-
-<section id="ai-lab" class="reveal">
-<div class="container">
-
-    <div class="eyebrow">MY CREATIVE WORK</div>
-    <h2>AI CREATIVE LAB</h2>
-
-    <div class="ai-lab-intro">
-        <p>
-            A collection of AI-generated videos,
-            visual experiments, and creative works.
-        </p>
-    </div>
-
-    <div class="video-grid">
-
-        <!-- Landscape videos -->
-
-        <div class="video-card reveal">            <div class="video-frame landscape">
-                <video
-                    muted
-                    loop
-                    playsinline
-                    preload="metadata">
-                    <source src="videos/video-01.mp4" type="video/mp4">
-                </video>
-                <button class="sound-toggle" aria-label="Unmute video"
-                    onclick="toggleSound(this)">🔇</button>
-            </div>
-            <div class="video-info">
-                <h3>AI Video 01</h3>
-                <p>AI-generated visual</p>
-                <span class="video-label">LANDSCAPE</span>
-            </div>
-        </div>
-
-        <div class="video-card reveal">
-            <div class="video-frame landscape">
-                <video
-                    muted
-                    loop
-                    playsinline
-                    preload="metadata">
-                    <source src="videos/video-02.mp4" type="video/mp4">
-                </video>
-                <button class="sound-toggle" aria-label="Unmute video"
-                    onclick="toggleSound(this)">🔇</button>
-            </div>
-            <div class="video-info">
-                <h3>AI Video 02</h3>
-                <p>AI-generated visual</p>
-                <span class="video-label">LANDSCAPE</span>
-            </div>
-        </div>
-
-        <div class="video-card reveal">
-            <div class="video-frame landscape">
-                <video
-                    muted
-                    loop
-                    playsinline
-                    preload="metadata">
-                    <source src="videos/video-03.mp4" type="video/mp4">
-                </video>
-                <button class="sound-toggle" aria-label="Unmute video"
-                    onclick="toggleSound(this)">🔇</button>
-            </div>
-            <div class="video-info">
-                <h3>AI Video 03</h3>
-                <p>AI-generated visual</p>
-                <span class="video-label">LANDSCAPE</span>
-            </div>
-        </div>
-
-        <!-- Portrait videos -->
-
-        <div class="video-card reveal">
-            <div class="video-frame portrait">
-                <video
-                    muted
-                    loop
-                    playsinline
-                    preload="metadata">
-                    <source src="videos/video-04.mp4" type="video/mp4">
-                </video>
-                <button class="sound-toggle" aria-label="Unmute video"
-                    onclick="toggleSound(this)">🔇</button>
-            </div>
-            <div class="video-info">
-                <h3>AI Short 04</h3>
-                <p>AI-generated short film</p>
-                <span class="video-label">PORTRAIT</span>
-            </div>
-        </div>
-
-        <div class="video-card reveal">
-            <div class="video-frame portrait">
-                <video
-                    muted
-                    loop
-                    playsinline
-                    preload="metadata">
-                    <source src="videos/video-05.mp4" type="video/mp4">
-                </video>
-                <button class="sound-toggle" aria-label="Unmute video"
-                    onclick="toggleSound(this)">🔇</button>
-            </div>
-            <div class="video-info">
-                <h3>AI Short 05</h3>
-                <p>AI-generated short film</p>
-                <span class="video-label">PORTRAIT</span>
-            </div>
-        </div>
-
-        <div class="video-card reveal">
-            <div class="video-frame portrait">
-                <video
-                    muted
-                    loop
-                    playsinline
-                    preload="metadata">
-                    <source src="videos/video-06.mp4" type="video/mp4">
-                </video>
-                <button class="sound-toggle" aria-label="Unmute video"
-                    onclick="toggleSound(this)">🔇</button>
-            </div>
-            <div class="video-info">
-                <h3>AI Short 06</h3>
-                <p>AI-generated short film</p>
-                <span class="video-label">PORTRAIT</span>
-            </div>
-        </div>
-
-        <div class="video-card reveal">
-            <div class="video-frame portrait">
-                <video
-                    muted
-                    loop
-                    playsinline
-                    preload="metadata">
-                    <source src="videos/video-07.mp4" type="video/mp4">
-                </video>
-                <button class="sound-toggle" aria-label="Unmute video"
-                    onclick="toggleSound(this)">🔇</button>
-            </div>
-            <div class="video-info">
-                <h3>AI Short 07</h3>
-                <p>AI-generated short film</p>
-                <span class="video-label">PORTRAIT</span>
-            </div>
-        </div>
-
-        <div class="video-card reveal">
-            <div class="video-frame portrait">
-                <video
-                    muted
-                    loop
-                    playsinline
-                    preload="metadata">
-                    <source src="videos/video-08.mp4" type="video/mp4">
-                </video>
-                <button class="sound-toggle" aria-label="Unmute video"
-                    onclick="toggleSound(this)">🔇</button>
-            </div>
-            <div class="video-info">
-                <h3>AI Short 08</h3>
-                <p>AI-generated short film</p>
-                <span class="video-label">PORTRAIT</span>
-            </div>
-        </div>
-
-        <div class="video-card reveal">
-            <div class="video-frame portrait">
-                <video
-                    muted
-                    loop
-                    playsinline
-                    preload="metadata">
-                    <source src="videos/video-09.mp4" type="video/mp4">
-                </video>
-                <button class="sound-toggle" aria-label="Unmute video"
-                    onclick="toggleSound(this)">🔇</button>
-            </div>
-            <div class="video-info">
-                <h3>AI Short 09</h3>
-                <p>AI-generated short film</p>
-                <span class="video-label">PORTRAIT</span>
-            </div>
-        </div>
-
-        <div class="video-card reveal">
-            <div class="video-frame portrait">
-                <video
-                    muted
-                    loop
-                    playsinline
-                    preload="metadata">
-                    <source src="videos/video-10.mp4" type="video/mp4">
-                </video>
-                <button class="sound-toggle" aria-label="Unmute video"
-                    onclick="toggleSound(this)">🔇</button>
-            </div>
-            <div class="video-info">
-                <h3>AI Short 10</h3>
-                <p>AI-generated short film</p>
-                <span class="video-label">PORTRAIT</span>
-            </div>
-        </div>
-
-        <div class="video-card reveal">
-            <div class="video-frame portrait">
-                <video
-                    muted
-                    loop
-                    playsinline
-                    preload="metadata">
-                    <source src="videos/video-11.mp4" type="video/mp4">
-                </video>
-                <button class="sound-toggle" aria-label="Unmute video"
-                    onclick="toggleSound(this)">🔇</button>
-            </div>
-            <div class="video-info">
-                <h3>AI Short 11</h3>
-                <p>AI-generated short film</p>
-                <span class="video-label">PORTRAIT</span>
-            </div>
-        </div>
-
-    </div>
+</article><article class="project">
+<img src="images/projects/oracle.svg" alt="Data intelligence dashboard concept with analytics and structured records" loading="lazy">
+<div class="project-body">
+<div class="meta">Data intelligence, in development</div>
+<h3>ORACLE</h3>
+<p>A modular data collection and validation system designed to turn authorized sources into structured, auditable datasets.</p>
+<ul class="tags"><li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>PostGIS</li></ul>
+<details><summary>Purpose and current focus</summary><h4>Purpose</h4><p>Organize collection workflows, validate incoming information, and maintain traceable records.</p><h4>Current focus</h4><p>Building the Python API and PostgreSQL foundation, with PostGIS capability planned.</p><span class="restricted">Repository access restricted</span></details>
 </div>
-</section>
-
-<!-- CONTACT -->
-
-<section id="contact" class="reveal">
-<div class="container">
-    <div class="eyebrow">GET IN TOUCH</div>
-    <h2>Let's Connect.</h2>
-
-    <p>
-        Open to meaningful conversations, professional connections,
-        and collaboration.
-    </p>
-
-    <div class="contact-info">
-        <p>
-            Email:
-            <a href="mailto:muhammadsyahrilramadhani081@gmail.com">
-                muhammadsyahrilramadhani081@gmail.com
-            </a>
-        </p>
-
-        <p>
-            Instagram:
-            <a href="https://instagram.com/msyahrilr_" target="_blank" rel="noopener noreferrer">
-                @msyahrilr_
-            </a>
-        </p>
-
-        <p>
-            WhatsApp:
-            <a href="https://wa.me/62816281120" target="_blank" rel="noopener noreferrer">
-                Chat with me
-            </a>
-        </p>
-    </div>
+</article><article class="project">
+<img src="images/projects/nexus.svg" alt="Integrated engineering workspace and workflow dashboard concept" loading="lazy">
+<div class="project-body">
+<div class="meta">Engineering workspace, in development</div>
+<h3>PROJECT NEXUS</h3>
+<p>A central engineering workspace coordinating standards, repositories, and development workflows across personal software projects.</p>
+<ul class="tags"><li>GitHub</li><li>Engineering Standards</li><li>Project Governance</li><li>Coding Agent</li></ul>
+<details><summary>Purpose and current focus</summary><h4>Purpose</h4><p>Bring project documentation, engineering practices, and progress tracking into one ecosystem.</p><h4>Current focus</h4><p>Establishing shared engineering standards and a consistent plan-code-test-review workflow.</p><span class="restricted">Repository access restricted</span></details>
 </div>
-</section>
+</article>
+</div>
+</div></section>
 
+<section id="ai-lab"><div class="wrap">
+<h2>AI Creative Lab</h2>
+<p class="intro">AI-generated videos, visual experiments, and creative works.</p>
+<div class="videos land"><figure><div class="video-frame"><video muted loop playsinline preload="none" poster="images/poster-01.jpg" aria-label="AI Video 01"><source src="videos/video-01.mp4" type="video/mp4"></video><button type="button" class="sound-toggle" aria-label="Unmute video" onclick="toggleSound(this)">🔇</button></div><figcaption>AI Video 01</figcaption></figure><figure><div class="video-frame"><video muted loop playsinline preload="none" poster="images/poster-02.jpg" aria-label="AI Video 02"><source src="videos/video-02.mp4" type="video/mp4"></video><button type="button" class="sound-toggle" aria-label="Unmute video" onclick="toggleSound(this)">🔇</button></div><figcaption>AI Video 02</figcaption></figure><figure><div class="video-frame"><video muted loop playsinline preload="none" poster="images/poster-03.jpg" aria-label="AI Video 03"><source src="videos/video-03.mp4" type="video/mp4"></video><button type="button" class="sound-toggle" aria-label="Unmute video" onclick="toggleSound(this)">🔇</button></div><figcaption>AI Video 03</figcaption></figure></div>
+<div class="videos port"><figure><div class="video-frame"><video muted loop playsinline preload="none" poster="images/poster-04.jpg" aria-label="AI Short 04"><source src="videos/video-04.mp4" type="video/mp4"></video><button type="button" class="sound-toggle" aria-label="Unmute video" onclick="toggleSound(this)">🔇</button></div><figcaption>AI Short 04</figcaption></figure><figure><div class="video-frame"><video muted loop playsinline preload="none" poster="images/poster-05.jpg" aria-label="AI Short 05"><source src="videos/video-05.mp4" type="video/mp4"></video><button type="button" class="sound-toggle" aria-label="Unmute video" onclick="toggleSound(this)">🔇</button></div><figcaption>AI Short 05</figcaption></figure><figure><div class="video-frame"><video muted loop playsinline preload="none" poster="images/poster-06.jpg" aria-label="AI Short 06"><source src="videos/video-06.mp4" type="video/mp4"></video><button type="button" class="sound-toggle" aria-label="Unmute video" onclick="toggleSound(this)">🔇</button></div><figcaption>AI Short 06</figcaption></figure><figure><div class="video-frame"><video muted loop playsinline preload="none" poster="images/poster-07.jpg" aria-label="AI Short 07"><source src="videos/video-07.mp4" type="video/mp4"></video><button type="button" class="sound-toggle" aria-label="Unmute video" onclick="toggleSound(this)">🔇</button></div><figcaption>AI Short 07</figcaption></figure><figure><div class="video-frame"><video muted loop playsinline preload="none" poster="images/poster-08.jpg" aria-label="AI Short 08"><source src="videos/video-08.mp4" type="video/mp4"></video><button type="button" class="sound-toggle" aria-label="Unmute video" onclick="toggleSound(this)">🔇</button></div><figcaption>AI Short 08</figcaption></figure><figure><div class="video-frame"><video muted loop playsinline preload="none" poster="images/poster-09.jpg" aria-label="AI Short 09"><source src="videos/video-09.mp4" type="video/mp4"></video><button type="button" class="sound-toggle" aria-label="Unmute video" onclick="toggleSound(this)">🔇</button></div><figcaption>AI Short 09</figcaption></figure><figure><div class="video-frame"><video muted loop playsinline preload="none" poster="images/poster-10.jpg" aria-label="AI Short 10"><source src="videos/video-10.mp4" type="video/mp4"></video><button type="button" class="sound-toggle" aria-label="Unmute video" onclick="toggleSound(this)">🔇</button></div><figcaption>AI Short 10</figcaption></figure><figure><div class="video-frame"><video muted loop playsinline preload="none" poster="images/poster-11.jpg" aria-label="AI Short 11"><source src="videos/video-11.mp4" type="video/mp4"></video><button type="button" class="sound-toggle" aria-label="Unmute video" onclick="toggleSound(this)">🔇</button></div><figcaption>AI Short 11</figcaption></figure></div>
+</div></section>
+
+<section id="contact"><div class="wrap"><div class="contact">
+<h2>Let's connect.</h2>
+<p>Open to meaningful conversations, professional connections, and collaboration.</p>
+<div class="actions"><a class="btn primary" href="https://wa.me/62816281120" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a><a class="btn" href="mailto:muhammadsyahrilramadhani081@gmail.com">Send an email</a><a class="btn" href="https://instagram.com/msyahrilr_" target="_blank" rel="noopener noreferrer">Instagram</a></div>
+<a class="email" href="mailto:muhammadsyahrilramadhani081@gmail.com">muhammadsyahrilramadhani081@gmail.com</a>
+</div></div></section>
 </main>
-
-<!-- FOOTER -->
-
-<footer>
-    © 2026 M. Syahril Ramadhani, S.Tr.Kom. All Rights Reserved.
-</footer>
-
+<footer>© 2026 M. Syahril Ramadhani, S.Tr.Kom. All rights reserved.</footer>
 <script>
 function toggleSound(button) {
     const currentVideo = button.parentElement.querySelector("video");
@@ -1673,7 +224,7 @@ function toggleSound(button) {
         entries.forEach(entry => {
             const video = entry.target;
             if (entry.isIntersecting) {
-                video.play().catch(() => {});
+                if (!matchMedia("(prefers-reduced-motion: reduce)").matches) video.play().catch(() => {});
             } else {
                 video.pause();
                 video.muted = true;
@@ -1703,7 +254,7 @@ function toggleSound(button) {
     let ticking = false;
 
     const setActiveLink = (sectionId) => {
-        if (!sectionId || sectionId === activeSectionId) return;
+        if (sectionId === activeSectionId) return;
         activeSectionId = sectionId;
 
         let activeLink = null;
@@ -1731,7 +282,7 @@ function toggleSound(button) {
     const updateActiveSection = () => {
         ticking = false;
         const activationLine = header.getBoundingClientRect().height + 24;
-        let current = sections[0];
+        let current = null;
 
         for (const section of sections) {
             if (section.getBoundingClientRect().top <= activationLine) {
@@ -1746,7 +297,7 @@ function toggleSound(button) {
             current = sections[sections.length - 1];
         }
 
-        setActiveLink(current.id);
+        setActiveLink(current && current.id);
     };
 
     const requestUpdate = () => {
@@ -1768,31 +319,6 @@ function toggleSound(button) {
     requestUpdate();
 })();
 
-// Scroll reveal: gracefully falls back to visible content if unsupported.
-(function () {
-    const revealItems = document.querySelectorAll(".reveal");
-
-    if (!("IntersectionObserver" in window)) {
-        revealItems.forEach(item => item.classList.add("is-visible"));
-        return;
-    }
-
-    const revealObserver = new IntersectionObserver((entries, observer) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add("is-visible");
-                observer.unobserve(entry.target);
-            }
-        });
-    }, {
-        threshold: 0.12,
-        rootMargin: "0px 0px -35px 0px"
-    });
-
-    revealItems.forEach(item => revealObserver.observe(item));
-})();
-
 </script>
-
 </body>
 </html>
